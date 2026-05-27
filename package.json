@@ -1,0 +1,17 @@
+{
+  "name": "small-business-booking-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/client",
+    "apps/server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace apps/server & npm run dev --workspace apps/client",
+    "build": "npm run build --workspace apps/server && npm run build --workspace apps/client",
+    "typecheck": "npm run typecheck --workspace apps/server && npm run typecheck --workspace apps/client",
+    "db:generate": "npm run db:generate --workspace apps/server",
+    "db:migrate": "npm run db:migrate --workspace apps/server",
+    "db:seed": "npm run db:seed --workspace apps/server"
+  }
+}
